@@ -1,0 +1,222 @@
+# slug|name|description|why it's inspiring|types|styles|elements|animation
+experiment-obys-agency|Obys® Experiment Space|A living WebGL archive of Obys agency's unpublished concepts, experiments and side projects.|Work thumbnails float in 3D and can be re-arranged into rings, spheres and cylinders; crisp Swiss type keeps the chaos legible.|agency|exp,3d,swiss,motion|hero,micro,layout|gsap,webgl,textreveal,transitions
+hollywoodexhibit2026-com|ELLE & Esquire — The New Hollywood|Online companion to Hearst's joint ELLE and Esquire Hollywood photography exhibition, by OSMOS.|Photographs curl like real paper inside a WebGL spiral on pure black — an Awwwards SOTD that turns a gallery into a ride.|culture|3d,dark,lux,exp|hero,scroll|webgl,story,st
+likova-space|LIKOVA|Website for a Class A business centre with flexible offices and amenities.|Proves real estate can feel editorial: big architectural photography, a quiet grid and smooth Locomotive/Barba page transitions (CSSDA WOTD).|realestate,corp|min,lux,swiss|hero,nav,scroll|webgl,lenis,transitions,parallax
+drone-riotters-com|Aevion by Riotters|Interactive 3D demo of Aevion, an autonomous LiDAR inspection drone, built by Riotters.|A product tech demo that won 13 recognitions: the 3D drone and point-cloud visuals explain the product better than copy could.|product,startup|3d,min,motion|hero,scroll|webgl,3dprod,lenis,st,story
+rideradian-com|Radian|Pre-order site for Radian's electric enduro motorcycle.|Textbook GSAP stack (ScrollTrigger, Flip, SplitText, CustomEase) on Webflow; warm off-white palette with a bold yellow product hero.|product,ecom,startup|min,motion,type|hero,scroll,micro|gsap,st,lenis,textreveal,transitions,3dprod
+hirotos-com|Hiroto Sato|Portfolio site of Japanese designer Hiroto Sato.|A minimal, WebGL-driven personal portfolio where restraint and motion do all the talking.|portfolio|min,exp,motion|hero,micro|webgl,transitions
+hear-ai|Hear|AI contact-centre intelligence platform for CX leaders.|Dark SaaS landing with warm coral accents and smooth Lenis scrolling — enterprise AI without the usual blue gradient.|saas,startup|dark,min|hero,scroll,pricing|lenis,st
+venice-inc|Venice|Independent design studio in Venice, California, partnering with AI and venture-backed companies.|The homepage is basically a client list set in elegant serif type — confident, typographic and almost image-free.|agency|type,min,swiss|hero,layout,case|textreveal
+showcase-noomoagency-com|Noomo Showcase|Noomo agency's showcase of immersive 3D and WebGL work for brands like Salesforce, AMD and Red Bull.|An immersive 3D reel-as-website; study how the loader, logo and scenes hand off to each other.|agency|3d,dark,exp|hero,case|webgl,transitions,story
+unanim-studio-en|unanim.studio ©26|Purpose-driven digital studio in Belgium building websites, platforms, apps and brands.|Huge cut-out silhouette and oversized wordmark in the hero; a CSSDA winner that mixes WebGL with bold editorial type.|agency|type,exp,motion|hero,about,case|webgl,textreveal
+orwell-byholm-co|What If Orwell Had a Website|Experimental tribute site imagining George Orwell's personal website, by HOLM studio.|An Awwwards favourite using GSAP DrawSVG, SplitText, Lenis and Three.js to tell a literary story through scroll.|portfolio,culture|exp,dark,type,motion|scroll,layout|gsap,lenis,webgl,textreveal,story,st
+sobha-privy-collection-com|Sobha Privy Collection|Showcase of Dubai's luxury villas, mansions and penthouses for Sobha Realty.|Awwwards SOTD: a zoom-on-scroll luxury story with sculptural 3D imagery and serif italics.|realestate|lux,dark,3d|hero,scroll|st,parallax,transitions,story
+felixrieseberg-com|Felix Rieseberg|Personal site of Felix Rieseberg (Electron co-maintainer).|A whole Three.js room scene as a homepage — a cosy, playful alternative to the standard dev portfolio.|portfolio|3d,exp,illus|hero,about|webgl,story
+inspiring-nk-studio|20 Years Inspired by People — nk.studio|An archive of stories, people and moments that inspired /nk.studio over 20 years.|Anniversary microsite done right: deep teal gradient, serif headline and a scroll-led archive.|agency,culture|grad,min,motion|hero,scroll,about|lenis,st,story,textreveal
+telhaclarke-com-au|Telha Clarke|Melbourne architecture and interior design studio.|Black screen, one giant custom wordmark, then architecture — a great example of a loud typographic entrance for a quiet discipline.|arch,agency|type,dark,brut|hero,nav,case|lenis
+vibrant-noomoagency-com|Vibrant Wellness|Interactive 3D body exploration for Vibrant Wellness labs, by Noomo.|Healthcare rendered as a soft glowing 3D experience — rare proof that health sites can be immersive.|health|3d,grad,motion|hero,scroll|webgl,story,st
+averi-ai|Averi|AI content engine for startups, built on Framer.|Light SaaS landing with inline icon-in-text headlines and product UI front and centre.|saas,startup|min,bento|hero,pricing|motionlib,lenis
+modus-fantik-studio|Modus by Fantik Studio|Immersive WebGL landing with pixel scenes, a draggable sphere and falling pixels.|A loader counter that hands off to playful physics; good reference for pixel/dither aesthetics.|agency|exp,dark,3d|hero,micro|webgl,lenis,story
+pedroluzelobos-com-en|Pedro Luz e Lobos|Portfolio of an honest wedding and couples photographer.|Big quiet Swiss-style headline, lots of air and a single landscape photo — photography portfolios don't need a carousel.|portfolio|min,swiss|hero,about|lenis
+attentionshoppers-net|Attention Kmart Shoppers|Streams 33 Kmart in-store PA tapes from 1973–1992 via the Internet Archive.|Retro editorial UI with tabular lists and a cassette player — a masterclass in nostalgic interface design.|culture|illus,swiss,exp|layout,micro|
+kolek-beta-vercel-app|Kolek Snowboards (concept)|Mobile-first storefront concept for a snowboard maker.|WebGL board hero, scroll-scrubbed ride film and quick-view board picker, built with GSAP ScrollTrigger and Lenis.|ecom,product|3d,motion|hero,scroll,micro|gsap,st,lenis,webgl,3dprod
+itomdev-com|ITom — Creative 3D Portfolio|Interactive 3D developer portfolio of Tomasz "ITom" Szmajda.|WebGL experiments and GSAP-heavy transitions; a solid reference for creative-dev portfolios.|portfolio|3d,exp,motion|hero,case|webgl,gsap,transitions
+baselinehq-com-part-4-html|Baseline Design Bootcamp|Free graphic design bootcamp with in-house course materials.|Course content laid out like a well-designed product: dark UI, illustrations and clear progression.|edu|dark,illus|layout,nav|
+pixelkarat-vercel-app|PixelKarat|Digital design and development studio.|Dark studio site with an orange 3D emblem and measured, grid-based layout.|agency|dark,3d,min|hero|webgl
+grungeology-org|Grungeology|A playful, retro-styled story site with a "rewind the story" interactive intro.|Textured, grungy illustration and display type — great for anyone tired of clean SaaS minimalism.|culture|illus,exp,dark|hero,story|story
+madethought-com|Made Thought|Global creative office in London and New York.|Classic serif wordmark centred on white — luxury branding agencies at their most restrained.|agency|min,lux,type|hero,case,nav|
+wedge-work|Wedge|Strategically-backed design agency creating category-defining brand worlds.|Newspaper-like editorial grid with a serif masthead and bold illustrated work — feels like a design magazine.|agency|swiss,type,illus|layout,case,hero|
+charles-fr|La Maison Charles|French maker of luminaires and collectible objects.|Full-bleed sculptural product photography with a tiny serif header — pure luxury e-commerce calm.|ecom|lux,min|hero,nav|
+maisonintegre-com|Maison Intègre|Bronze furniture and lighting made by lost-wax casting in Ouagadougou.|Dark, moody material photography that lets craft and texture lead.|ecom|lux,dark,min|hero|
+blond-cc|BLOND|London industrial and product design agency.|Huge neon-lime wordmark over studio photography; brutal scale, simple structure.|agency|type,brut|hero,case|
+officebenganz-com|Office Ben Ganz|Design, images and objects for clients in culture and commerce.|Collage-heavy, experimental portfolio grid that rewards exploration.|agency,portfolio|exp,brut|layout,case|
+albersfoundation-org|Josef & Anni Albers Foundation|Website of the Josef & Anni Albers Foundation.|Gallery-like whitespace, serif type and art presented as objects — museum web design at its calmest.|culture|min,swiss|layout,about|
+typical-net|TYPICAL Home Goods|Bath towels and home goods by Typical.|Playful product storytelling with bold orange, retro type and a giant hero product.|ecom|type,illus|hero,micro|
+etoile-com|Étoile|Beauty accessories and makeup storage brand.|Fashion-editorial product pages with an oversized serif logotype.|ecom|lux,type|hero,nav|
+conwest-com|Conwest|Real estate development in Metro Vancouver.|Dark, cinematic real estate site with a custom wordmark and strong headline stacking.|realestate,corp|dark,type|hero,nav|
+stripe-press|Stripe Press|Stripe's book publishing imprint — "ideas for progress".|Books rendered as 3D objects on landscape backdrops; the definitive example of immersive publishing UI.|culture,ecom|3d,exp,lux|hero,micro|webgl,3dprod
+under10archive-com|Under10Archive|Independent platform for music video research and archive.|Swiss-style typographic layout on black; information-dense but beautifully set.|culture|swiss,type,dark|layout|
+berryreader-com|Berry eReader|An e-reader for iPhone designed to help you read more.|A calm, near-monochrome product page — one sentence of serif type does the selling.|product,startup|min,type|hero|
+fredericlord-com|Frédéric Lord|Creative director in Montréal.|Dark portfolio with floating project cards and a playful layout that breaks the grid.|portfolio|dark,exp|hero,case|
+maximalestudio-com|Maximale|Madrid studio for architecture, interior design and objects.|Giant serif wordmark crossing the fold with interior photography behind — architecture meets editorial.|arch|lux,type|hero,about|
+atera-spa|Atera|Luxury spa and bathhouse in Glasgow city centre.|Warm, sun-washed photography and minimal UI create a feeling of calm before you read a word.|health,corp|lux,min|hero|
+istdawards-com|ISTD Typographic Awards|International Society of Typographic Designers' typographic awards.|Enormous letters scattered across black — exactly what a typography award site should feel like.|culture,edu|type,swiss,dark|hero,layout|
+typedarkroom-com|Type Darkroom|An experimental type foundry/project.|Red-on-black glitchy display type with terminal-like links; experimental typography reference.|culture|type,brut,exp,dark|hero,nav|
+madebyhusk-com|HUSK|Custom kitchen fronts for IKEA, Howdens and DIY cabinets, made in Bristol.|Clean interior photography with a simple centred CTA — a premium, direct e-commerce hero.|ecom,arch|min|hero|
+martinfoucaut-com|Martin Foucaut|Independent motion designer based in Rotterdam.|Terminal-style dark grid layout full of small type — distinctive, systematic portfolio.|portfolio|dark,swiss,brut|layout,case|
+t-able-org-en|T/ABLE 台灣風味學|Taiwanese food culture platform that starts from the dining table.|Bold food photography with Chinese typography set over images — a vivid editorial reference.|culture|swiss,type|hero,layout|
+instituteforpostnaturalstudies-org|Institute for Postnatural Studies|Centre for artistic experimentation and post-natural research.|Bright red bars of condensed type over imagery — loud, poster-like and unmistakably art-world.|culture,edu|brut,type|hero,layout|
+tacaloa-com|Tacaloa|Tacos and tortilla dining room in Mexico.|Retro badge typography and illustration framing food photography — restaurant sites with personality.|ecom|illus,type|hero,nav|
+haikoo-org|Haikoo Studio|Design, art direction, 3D and animation studio.|A dense, dark index-style list of clients and work — information design as a portfolio.|agency|dark,swiss|layout,case|
+activetheory-net|Active Theory|Creative digital production studio known for immersive WebGL experiences.|One of the defining WebGL studios — their site is a 3D environment that doubles as a portfolio.|agency|3d,dark,exp|hero,case|webgl,transitions,story
+fantasy-co|Fantasy|AI-native digital product design agency.|Cinematic dark hero with automotive render; premium agency positioning through imagery.|agency|dark,lux,3d|hero,case|
+makemepulse-com|makemepulse|Global creative studio crafting digital platforms and immersive experiences.|Light, airy type set on a black frame with spaced lowercase words — modern agency hero.|agency|min,type,motion|hero,case|textreveal
+michaelbay-studio|Michael Bay — Filmmaker|Official site of film director Michael Bay.|Acid green, huge numerals and scattered thumbnails — a director site that refuses to be predictable.|portfolio,culture|brut,exp|hero,nav|
+4wide-jp|4WIDE|Japanese creative web studio.|Dark list-based index with hover previews — a lesson in minimal navigation.|agency|dark,min|nav,case,micro|
+nk-studio|/nk.studio|Independent branding and digital design studio.|"Move the needle." — big Swiss sans headline, generous whitespace, very clear structure.|agency|swiss,min,type|hero,case|
+unseen-co|Unseen Studio|Creative production agency for brand, digital and motion.|Soft pastel loader into a playful, motion-rich studio site.|agency|motion,exp|hero,case|webgl,transitions
+orchestrated-nl|Orchestrated|Immersive motion design practice by Joris van Raaij.|A single morphing shape on black — motion design as identity.|portfolio|dark,motion,min|hero|webgl
+incredible-space-com|Incredible Space|A series of seven doors, seven rewritten rules of architecture.|Arched doors in a dark gold palette — interactive storytelling about architecture.|arch,culture|dark,lux,3d|hero,story|webgl,story
+katiasmet-com|Katia Smet|Freelance creative developer from Belgium.|Floating petals and a romantic script logo; fun particle hero for a dev portfolio.|portfolio|exp,illus,motion|hero|webgl
+keseysignal-2advanced-com|The Kesey Signal|Narrative experience by 2Advanced about truths embedded in code.|Deep-blue, sci-fi interactive narrative — FWA-style storytelling on the web.|culture|dark,exp|hero,story|webgl,story
+profiil-com|PROFIIL|Interactive 3D maps and relief maps.|Starry dark space with a crescent and spaced serif type — product presentation through atmosphere.|product,corp|dark,lux,3d|hero|webgl,3dprod
+akqa-com|AKQA|Frontier agency for design, innovation and AI.|Massive headline type over cinematic imagery — enterprise-scale agency positioning.|agency,corp|type,lux|hero,case|
+olivergareis-com|Oliver Gareis|Germany-based web and interaction designer.|Enormous cropped wordmark at the bottom of a white page — bold, minimal personal branding.|portfolio|min,type,swiss|hero,footer|
+screenagers-io|Screenagers|Multidisciplinary creative studio.|Neon HUD-like interface graphics on black; game-UI aesthetics for a studio site.|agency|dark,exp,3d|hero,micro|webgl
+discarchive-art|DISC™|An interactive 3D CD jewel-case archive celebrating physical media.|Physical media as interactive 3D objects; great reference for object-based browsing.|culture|3d,dark,exp|hero,micro|webgl,3dprod
+2xa-studio|2xA|Award-winning computational design studio.|Generative, code-driven visuals make the studio's craft the hero.|agency|exp,dark,motion|hero,case|webgl
+unhued-4wide-jp-en|Unhued|An interactive story by 4WIDE: one day the colours vanished from a peaceful forest.|Narrative WebGL storytelling — a good study in pacing and colour as interaction.|culture|exp,illus,3d|story,scroll|webgl,story,st
+daikifujita-com|Daiki Fujita|Portfolio of a Tokyo-based web and interactive designer.|Dark, cinematic portfolio with subtle interactive motion.|portfolio|dark,motion,min|hero,case|webgl,transitions
+undreamstudio-com|Undream Studio|Award-winning immersive web design and WebGL studio in Pune, India.|An Indian studio winning on the global stage with WebGL-first storytelling.|agency|dark,3d,exp|hero,case|webgl,story
+geoform-co|GEOFORM®|Full-service multidisciplinary design studio.|Giant headline sentence with inline product images between letters — a brilliant typographic hero.|agency|type,exp|hero,layout|
+mandl-design|Christoph Mandl|Product design, UX and branding.|Bright red wordmark on sage green — confident colour and type, nothing else.|portfolio|min,type|hero|
+gethoy-app|Hoy|Mac menu-bar app to drop files to your people.|Floating avatars orbiting a central face — a playful, human product hero.|product,startup|min,illus|hero,micro|
+sunstill-app|Sunstill|Live wallpaper of sunlight on a wall for your Mac.|Warm shadow photography and soft UI chips — mood-led product marketing.|product|min,lux|hero|
+petrillo-studio|Petrillo.studio|Design practice founded by Arthur Petrillo.|Huge date numerals on saturated red with a blurred black orb — poster-like and experimental.|portfolio,agency|brut,type,exp|hero|
+tegra-nyc|Tegra|Interior construction firm in New York.|Bold red logotype with monochrome industrial photography — construction done with editorial confidence.|corp,arch|type,swiss|hero,about|
+muesli-ing|Muesli|A reader that listens: read, listen to or talk through books.|Simple centered serif headline and product demo — calm consumer AI marketing.|product,startup|min,type|hero|
+yanndo-com|Studio Yann Do — JUNGLE|Independent graphic design studio.|Overlapping display letterforms in the hero — typography as illustration.|agency,portfolio|type,exp|hero|
+soma-health-co|Soma|A fitness tracker for your mind on Mac and iPhone.|Gentle beige palette and one focused input — a wellness product that feels quiet.|health,product|min|hero|
+fonting-co|Fonting|Organise and preview the fonts on your Mac.|Colourful glyph tiles as product illustration — clear, friendly app landing page.|product|min,illus|hero,micro|
+northeasttomato-com|Northeast Tomato|California tomatoes, NJ canning.|Packaging-style illustration, chunky type and a marquee footer — CPG branding with joy.|corp,ecom|illus,type|hero,footer|
+onceagain-au|Once Again|Post-consumer waste furniture.|Sustainability stats in giant blue type over showroom photography — data as design.|ecom,arch|type,brut|hero,about|
+notreal-media|"NOTREAL"|A satirical "BBL clinic for artificial intelligence".|Heavy grotesk type with sculptural imagery — tongue-in-cheek editorial design.|agency|type,exp|hero|
+justinschueler-com|Justin Schueler|Designer, founder and creative strategist.|Tiny type, lots of whitespace and small icon tiles — minimal portfolio done perfectly.|portfolio|min|hero,about|
+danielyesung-com|Daniel In|Mobile product designer at NerdWallet.|Isometric pixel-art world as the homepage — a playful, illustrative portfolio.|portfolio|illus,exp|hero|
+madebyigor-com|Made by Igor|Creative developer portfolio.|Dark green atmosphere with a huge bottom-anchored title — moody creative-dev site.|portfolio|dark,type,motion|hero|webgl
+oblikworks-com|Oblikworks|Architectural visualization and 3D rendering studio.|Clean split between bold statement and photo-real renders — ideal for archviz studios.|arch,agency|min|hero,case|
+halaska-com|Halaska|Design studio for funded tech teams.|Grey, sparse layout with tiny UI previews — understatement as positioning.|agency|min|hero,case|
+mannadesign-net|Manna|Branding and web design agency in Donegal, Ireland.|Large friendly headline with logo strip and work previews; straightforward agency template done well.|agency|min|hero,case|
+operaneon-com|Opera Neon|Opera's agentic AI browser.|Product UI floating in a soft-shadowed scene — modern browser/product presentation.|saas,product|min,grad|hero|
+teriksandersstudio-com|Teri Sanders|New York visual artist and portrait painter.|Paintings in a strip above a massive name — the art leads, the type anchors.|portfolio|type,min|hero|
+shapesbyhydro-com-en|Shapes by Hydro|Hydro's aluminium design platform: all things aluminium.|Soft pastel product photography and a calm grid — corporate material storytelling.|corp|min|hero,layout|
+mariona-agency-en|Mariona Agency|Mediterranean design for brands and events.|Ornamental frame logotype on black — playful retro branding.|agency|exp,type|hero|
+leslie-world|LESLIE.WORLD|Leslie Sharpe — creative director, designer, writer.|A tiny pixel logo on a white-to-grey gradient — confidence through emptiness.|portfolio|min,exp|hero|
+aitormurillo-com|Aitor Murillo|Front-end developer in Barcelona.|Black-and-white abstract imagery and compact type — elegant dev portfolio.|portfolio|dark,min|hero,case|
+mareksevcik-com|Marek Ševčík|Product and innovation design portfolio.|Simple bold statement over a rich project row — fast scanning portfolio layout.|portfolio|min|hero,case|
+dada-montreal-ca|DADA 2026|Immersive design event in Montréal.|Green and pink letter blocks on brutalist architecture photo — perfect event identity on the web.|culture|brut,type|hero|
+anekdotestudio-dk|Anekdote Studio|Identity systems for growing companies.|Black canvas with bold identity work — branding studio portfolio that shows systems, not logos.|agency|dark,exp|hero,case|
+bauhausclock-com|Bauhaus Clock|Clock screensaver for Mac, iPhone and iPad.|Clean Apple-style product page with geometric Bauhaus art in context.|product|min|hero|
+wam-studio|Warren and Mahoney|Architecture practice in New Zealand and Australia.|Blue water texture with a cut-out W — a bold opening for an architecture firm.|arch|swiss,type|hero|
+ossa-wine|OSSA Wines|Tasmanian wine estate.|Black, centred, spaced serif — luxury wine branding with total restraint.|ecom|lux,dark,min|hero|
+uncut-wtf|UNCUT.wtf|Free typeface catalogue focusing on contemporary display typefaces.|Massive blackletter-like logotype and pill filters — a type catalogue with attitude.|culture|type,brut|hero,layout|
+middlename-co-uk|Middle Name|Branding and design studio.|Huge blue sans headline and product shots on white — tidy Swiss branding studio.|agency|swiss,type,min|hero,case|
+counter-forms-com|Counter Forms|Typographic venture challenging the ordinary.|A collage of type specimens and archival scans — editorial chaos with system.|culture|swiss,type,exp|layout|
+buffet-digital|Buffet|Digital studio.|Huge glowing serif over colourful glass photography — warm and appetising agency site.|agency|lux,type|hero|
+makingsoftware-com|Making Software|A reference manual for people who design and build software.|Technical-drawing illustrations in blue line art; an editorial explainer you want to read.|edu,culture|illus,swiss|layout,scroll|
+snohetta-com|Snøhetta|Global transdisciplinary practice across architecture, landscape and design.|Simple serif statement and a strip of project photography — global architecture firm done simply.|arch,corp|min,swiss|hero,case|
+wiz-io|Wiz|AI cybersecurity for cloud and AI applications.|Blue, polished enterprise SaaS hero with a 3D illustration and a big logo wall.|saas,corp|grad,illus|hero,pricing|
+jackywinter-gallery|Jacky Winter Gallery|Collingwood arts space showcasing design-led creative work.|Colour-blocked artwork tiles on black — gallery browsing with energy.|culture|exp,illus|hero,layout|
+visualjournal-it|Visual Journal|The best in branding, editorial and graphic design.|Tidy editorial grid of design projects — a calm way to present curated work.|culture|swiss,min|layout|
+xk-studio|XK Studio|Art, design and motion practice with experimentation at its core.|Full-bleed red ribbon render on black — a motion studio site that is pure image.|agency|exp,3d,dark|hero|
+othermeans-us|Other Means|Design studio creating new visual languages.|Documentary photography of their posters in situ — work shown where it lives.|agency|swiss,min|hero,case|
+lafour-com|LAFOUR|Production company for stills, motion and fashion shows.|Fashion-grade photography edge to edge with nearly invisible UI.|agency|lux,min|hero|
+muda-co|MUDA|Museum of Digital Art initiative by the Digital Arts Association.|Orange and blue blocks with a dot-matrix counter — a digital museum that looks digital.|culture|exp,brut|hero,layout|
+softlabor-biz|Soft Labor|Research arm of Soft Labor, a strategic consultancy.|Peach background and a blurry serif masthead — an editorial newsletter site with character.|corp,culture|type,swiss|hero,layout|
+tiger-exposed|Tiger Dingsun|Web developer and graphic designer in NYC.|An index of everything in columns — the 'list' portfolio at its purest.|portfolio|brut,swiss|layout,nav|
+anorakfilm-com|ANORAK|Creative production company in Berlin.|The whole homepage is a flowing paragraph of director names — typographic manifesto as navigation.|agency|type,brut|nav,layout|
+threezerofive-studio|Three Zero Five|London creative studio.|Address and roster set in massive condensed caps — text-only homepage with presence.|agency|type,min,swiss|hero|
+schemamagazine-com|Schema Magazine|Fashion and culture magazine.|Fashion editorial photography with a minimal masthead — magazine on the web.|culture|lux,min|hero|
+becaneparis-com|Bécane|Technical, protective clothing for urban riders.|A small product figure on vast white — luxury fashion e-commerce restraint.|ecom|min,lux|hero,nav|
+anaiis-world|anaiis|Musician anaiis's official website.|Full-bleed cinematic film still as the homepage; music sites as short films.|culture,portfolio|lux,dark|hero|
+optimism-io|Optimism|Blockchain infrastructure for developers.|Soft blurred gradients and a calm modal-led hero for a crypto brand.|fintech,saas|grad,min|hero|
+prado-com-en-eu|prado|Invisible home technology.|A stone monolith product shot with tiny UI — premium hardware presentation.|product,arch|lux,min|hero|3dprod
+sandbar-com|Stream by Sandbar|Private voice ring for notes, chat and dictation.|Two chrome rings in soft-focus close-up — hardware launch with Apple-level polish.|product,startup|lux,min|hero|3dprod
+thayon-com|Thayon|Frontier AI talent and executive search.|Serif headline on white with a single soft gradient image — understated B2B.|corp,startup|min,grad|hero|
+getsphere-com|Sphere|AI-native global tax compliance software.|Clean serif-led fintech landing with real product UI.|fintech,saas|min|hero,pricing|
+deadwater-fr|DEADWATER|Web design and development studio since 2012.|Massive bottom-anchored wordmark on black — a bold, brutal studio home.|agency|brut,dark,type|hero|
+how-studio|HOW+HOW|Branding agency in London and Los Angeles.|Clean, image-led case-study layout for a brand agency.|agency|min|hero,case|
+baukit-app-en|Baukit|Draw a house in your browser, see it in 3D and price it.|Soft green hills and a floor-plan UI — a friendly product hero for a complex tool.|saas,arch|min|hero|3dprod
+sparkpark-digital|Sparkpark|AI design studio.|"We build the thing. And the machine that builds it." — staggered type as layout.|agency|type,swiss|hero|textreveal
+corridoradvisors-com|Corridor|AI-native benefits brokerage.|Surreal outdoor photo plus a serif headline — insurance made human.|fintech,startup|min|hero|
+gob-earth|gob|On-body tools for everyday life.|Close-up portrait and blob logotype on cobalt blue — confident brand-led product hero.|product,startup|type,exp|hero|
+zero-inc|Zero|AI-native CRM for startups.|Lime glow and a chrome orb in the hero — SaaS with personality.|saas,startup|grad,3d|hero,pricing|motionlib
+athleticsnyc-com|Athletics|A brand studio in New York.|Big serif statement on dark with full-bleed work — agency case-study pacing.|agency|dark,type|hero,case|
+nekohealth-com-en|Neko Health|Full-body health scans: a bigger picture of your health.|Warm portrait photography and calm serif type — premium healthcare done right.|health,startup|min,lux|hero|
+weareexample-com|We Are Example|Brand strategy, PR and placemaking.|Huge stacked condensed headline with photos tucked into the type — editorial agency energy.|agency|type,brut|hero|
+generaladmission-house|General Admission|A cultural platform for the arts, built for artists.|Scattered image collage with big type — a pin-board homepage.|culture|exp,swiss|layout|
+dmcg-co|The Design Office of David McGillivray|Brand and software design by David McGillivray.|Product renders floating on white — a quiet, object-led portfolio.|portfolio|min|hero,case|3dprod
+portresearch-co|Port Research|Original research for B2B SaaS by Erin Balsa.|Illustrated theatre-curtain scene with characters — illustration makes B2B content memorable.|corp|illus,exp|hero|
+monolayer-dev|monolayer|Turns code or intent into self-running software in your own cloud.|Glitch-line graphics and mono type on light grey — developer-tool aesthetic with edge.|saas,startup|exp,swiss|hero|
+niceunderground-xyz|niceunderground|Practice of Antonio Pezzella, new media artist.|Black canvas with tiny mono text and WebGL experiments.|portfolio|dark,exp|hero|webgl
+zero-university|Zero University|Learn in simulated environments at the world's best companies.|Isometric city illustration under a simple hero — education with a playful twist.|edu,startup|illus,min|hero|
+peekpaper-com|Peek Paper|A daily editorial publication celebrating the web.|Newspaper masthead with illustrated cards — editorial web publication done charmingly.|culture|swiss,illus|layout|
+vonder-ai|VONDER|Intelligent eyewear made for your mind.|Huge thin serif wordmark over a portrait — premium wearable branding.|product,startup|lux,type|hero|
+iventions-com|Iventions|International event agency for events, exhibits and sports.|Violet light beams and giant cropped wordmark — event energy in a static hero.|agency|type,grad|hero|
+infinitegarden-com|Infinite Garden|AI research lab building the future of commerce.|Thin line sunburst on white — generative minimal art direction.|startup|min,exp|hero|webgl
+martincantonny-com|Martin Cantonny|Freelance creative technologist focused on motion.|Numbered green tiles in a grid — a playful, systematic index.|portfolio|min,exp|layout,micro|
+exhibition-ofhorse-se|Of/Horse Exhibition|A scroll-driven 3D exhibition on equine arena surfaces.|Scroll-driven 3D gallery room — science communication as an exhibition.|culture,edu|3d,dark|scroll,story|webgl,st,story
+bfcm-shopify-com|Shopify BFCM 2026|Real-time global shopping stats on Shopify during Black Friday Cyber Monday.|A live data globe and playful typography — data visualisation as event.|ecom,corp|3d,exp|hero|webgl,story
+steel-dev|Steel|Open-source browser infrastructure for AI agents.|Blue wireframe illustration and crisp dev-tool layout.|saas,startup|min,illus|hero|
+handsomefrank-com|Handsome Frank|Illustration agency representing leading illustrators.|Hand-drawn landscape and chunky display type — illustration agency site that is itself illustrated.|agency|illus,type|hero|
+fal-ai|fal|Generative media platform and AI inference APIs.|Pixelated collage on olive with bold lime CTA — dev platform with art direction.|saas|exp,brut|hero|
+unitedcarriers-com|United Carriers|Global freight forwarding and logistics.|A glowing globe and "Every leg of the journey" — a logistics site that won CSSDA WOTD.|corp|dark,3d|hero,scroll|webgl,st,story
+exe-dev|exe.dev|A private computer for your agents.|Teal panel, serif type and a Hokusai-like wave — dev tools with editorial flair.|saas,startup|swiss,illus|hero|
+strawberrybrowser-com|Strawberry Browser|Browser with AI teammates that work alongside you.|Cute pixel mascots around a product window — friendly AI branding.|saas,product|illus,min|hero|
+maximatherapy-com|Maxima Therapy|Personalised support for neurodivergent individuals.|Bright, playful character illustrations — healthcare that feels welcoming.|health|illus|hero|
+carnilove-ashfall-studio|Carnilove|Pet food brand site by Ashfall Studio.|Huge condensed maroon headline on peach — punchy CPG branding.|ecom|type|hero|
+shortscut-com|Shortscut|Launch video and social content agency.|Headline with inline video thumbnails between words — great for agencies.|agency|type,min|hero|
+antoniocalvino-com|Antonio Calvino|Independent brand designer.|Minimal nav over a cinematic VR photo — brand designer with a filmic edge.|portfolio|min|hero|
+surya-aditya-com|Surya Aditya|Selected web development works.|Dark, motion-led dev portfolio.|portfolio|dark,motion|hero,case|webgl
+joyco-studio|JOYCO|Creative studio — "the new generation of rebels".|Collage of 3D characters with Swiss info bars — high-energy studio branding.|agency|3d,exp,swiss|hero|webgl
+adrienquechon-com|Adrien Quéchon|Freelance creative developer in France.|Black hero with outlined serif and a 3D object — classic creative developer aesthetic.|portfolio|dark,3d,type|hero|webgl
+subframe-com|Subframe|Design tool connected to your codebase.|Floating UI cards and simple centred hero — clean SaaS reference.|saas|min|hero,pricing|
+useplanes-com|Planes|Animated React components for shadcn/ui and Next.js.|Dark radial lines behind a centred hero — component library marketing.|saas|dark,motion|hero|motionlib
+kite-new|Kite|Design canvas for AI agents and humans.|Big product screenshot, tiny chrome — product-led SaaS landing.|saas|min|hero|
+bridgemoney-co|Bridge|Debit card rewards app.|Giant coin and fat italic type on black — fintech with swagger.|fintech|dark,type|hero|
+aren-com|Aren|HIPAA-compliant agentic AI for nurses.|Soft blue medical palette with a phone mockup — trustworthy health tech.|health,saas|min|hero|
+inflight-co|Inflight|The feedback layer for prototypes.|Dark hero with a highlighted word — tight SaaS messaging.|saas|dark,min|hero|
+krea-ai-krea-3|Krea 3|Krea's production image editing model.|Editorial fashion image with annotation chips — AI product as creative tool.|saas,product|min|hero|
+trbn-design|Denis Turbin|Website and product design by Denis Turbin.|Retro OS-style desktop layout with windows — interactive portfolio concept.|portfolio|exp,dark|hero,nav|
+byassociationonly-com|By Association Only|Shopify Platinum agency for design-conscious brands.|Dark, cinematic hero with a single serif line — premium e-commerce agency.|agency|dark,lux|hero|
+carbonapp-eu-en|Carbon|iPhone app for your car collection.|Dark night-sky aesthetic with serif italics — moody app landing.|product|dark,lux|hero|
+hellomatik-com-en|Hellomatik|AI that knows your company.|Cinematic aerial ship photo with a serif headline — enterprise AI without stock robots.|saas,corp|lux|hero|
+incolume-mx|Incólume|Brand strategy and design agency.|Tiny centred serif statement on white — ultra-minimal agency.|agency|min|hero|
+nooon-studio|NOOON|Brand and web for energy, construction and infrastructure.|Light, airy layout with italic serif accents — studio for heavy industries made elegant.|agency|min,type|hero,footer|
+dappled-com-au|Dappled Studios|Web design, app development and AI automation studio.|Pixelated forest painting with an italic serif — beautiful, unusual studio hero.|agency|illus,exp|hero,footer|
+santalarch-com|Santalarch|Architectural studio built on precision and intent.|Massive SANTAL wordmark bleeding off the top — architectural Swiss type.|arch|swiss,type,min|hero,footer|
+tale-dev|Tale|Project workspace for teams and AI agents.|Classic product-led SaaS with clear hierarchy and a great footer.|saas|min|hero,footer|
+joinvitrine-com|Vitrine|A Mac canvas for your design references.|Moodboard-like product preview with gentle gradients.|product|min,grad|hero,footer|
+lettra-dev|Lettra by JOYCO|Expressive, kerned text for Three.js scenes.|A developer library site that demos itself — WebGL typography in action.|saas|exp,type|hero|webgl,textreveal
+chaosmos-studio|Chaosmos|Small studio making calm, clever puzzle and arcade games.|Particle-dot logotype — playful game studio with a memorable footer.|agency|exp,illus|hero,footer|
+lanternhq-com|Lantern|Purchasing AI for distributors.|Isometric warehouse illustration and stats — B2B made vivid.|saas,corp|illus|hero,footer|
+inferact-ai|Inferact|Frontier inference you control.|Highlighter-style headline over a blue particle-wave image — technical brand with art direction.|saas,startup|exp|hero,footer|
+quangdinh-im|Better Call Quang|Branding, digital and product design portfolio.|Three.js-powered portfolio with a creative footer featured on footer.design.|portfolio|dark,3d|hero,footer|webgl
+terrafirma-inc|TerraFirma|AI-enabled software and remote operations for construction.|Control-room photography and dark UI — construction tech made cinematic.|corp,startup|dark|hero,footer|
+luckyairballoon-com|Lucky Air Balloon|Learn AI by building Roblox games.|Game-world thumbnails and bright CTA — fun edtech landing.|edu,startup|illus|hero,footer|
+trove-quest|Trove|A personal archive you can trust like your memory.|Large serif headline on cream — warm, literary product landing.|product,startup|min,type|hero,footer|
+baseten-co|Baseten|Platform for inference, training and execution.|Isometric green blocks and crisp grid — dev-infra SaaS illustration.|saas|illus,min|hero,footer|
+relato-com|Relato|AI content agents for marketing teams.|Light SaaS with a node diagram hero and a big logo strip.|saas|min|hero|
+trustly-com|Trustly|Smarter payments with open banking.|Bold centred headline and product demo — clean fintech landing.|fintech|min|hero|
+telli-com|telli|AI agent platform for customer experience.|Pastel landscape painting behind the hero — soft, human AI brand.|saas,startup|illus,grad|hero|
+getsymmetry-com|Symmetry AI|Personal AI work agents for every teammate.|Hand-painted shapes and floating cards — illustrative SaaS.|saas,startup|illus|hero|
+restless-ai|Restless|Makes your API self-improving.|Cyan blueprint aesthetic and code callouts — dev tool with a distinct colour world.|saas,startup|exp|hero|
+crafted-is|Crafted|Italy-based studio building high-impact Framer websites.|Dark Framer showcase with product video — SaaS website agency.|agency|dark,min|hero|motionlib
+audienceful-com|Audienceful|Agentic email marketing automation.|Email-template cards fanned below the hero — product preview as collage.|saas|min|hero|
+ratel-sh|Ratel|Self-improvement layer for AI agents.|A honey badger illustration on dark green — memorable mascot-led dev tool.|saas,startup|dark,illus|hero|
+mistral-ai|Mistral AI|Frontier open models.|Pixel orange blocks and clear hierarchy — strong AI brand identity.|saas,corp|exp,min|hero|
+paper-design|Paper|Design tool for teams shipping with agents.|Product UI as hero, tight type — design tool landing.|saas|min|hero|
+schmelzle-de|Schmelzle+Partner|Industrial building architects.|Full-bleed industrial architecture with a strong wordmark.|arch,corp|swiss|hero|
+noww-ch|NOWW|Office planning and interior architecture in Lucerne.|Massive black sans on grey — Swiss interior studio doing Swiss type.|arch|swiss,type,min|hero|
+buffmotion-com|Buff Motion|Motion design and animation studio for US and UK brands.|Italic serif mixed with sans and a handwritten swoosh — editorial motion studio.|agency|type,motion|hero|
+superlogical-com-rex|Rex by Superlogical|A modern terminal for Mac.|Pastel gradient with real app windows — Apple-native product page.|product|grad,min|hero|
+elyx-design|Elyx|Design essays and products.|Serif headline with hand-drawn scribbles — editorial, human, opinionated.|startup|illus,type|hero|
+linear-app|Linear|Purpose-built tool for planning and building products.|The reference for dark, precise SaaS UI — every gradient and border is intentional.|saas|dark,min,bento|hero,pricing,micro|motionlib
+stripe-com|Stripe|Financial infrastructure to grow your revenue.|The famous animated gradient wave and meticulous layout — still the benchmark for fintech marketing.|fintech,saas|grad,min|hero,nav,pricing|webgl,micro
+vercel-com|Vercel|Agentic infrastructure for the web.|Monochrome Geist type and a single triangle — developer branding through ruthless simplicity.|saas|min,swiss|hero,nav|
+lusion-co|Lusion|Award-winning 3D and interactive web studio.|Gold-standard WebGL studio site; physics, 3D and transitions in perfect balance.|agency|3d,exp,motion|hero,case|webgl,transitions,story
+igloo-inc|Igloo Inc.|Web3 company site famous for its icy 3D experience (Awwwards SOTY).|A frozen 3D world with glass-like particles — one of the most celebrated WebGL sites.|startup,corp|3d,dark,exp|hero,scroll|webgl,st,story
+bruno-simon-com|Bruno Simon|Bruno Simon's creative portfolio — drive a little car around a 3D world.|The iconic 'drive-around' Three.js portfolio; essential study for interactive 3D.|portfolio|3d,exp,illus|hero,micro|webgl,story
+raycast-com|Raycast|Shortcut to everything on Mac.|Red glass light streaks on black — the dark product site everyone references.|saas,product|dark,3d,grad|hero,pricing|webgl,3dprod
+family-co|Family|A delightful crypto wallet.|Cute 3D characters and soft UI — proof that fintech can be joyful.|fintech,product|illus,3d,min|hero,micro|motionlib
+rauno-me|Rauno Freiberg|Interaction designer working with Vercel and Devouring Details.|A craft-focused personal site — study its micro-interactions closely.|portfolio|min,type|hero,micro|motionlib
+basement-studio|basement.studio|Studio that "makes cool shit that performs".|Dark, bold and playful; heavy custom WebGL and transitions.|agency|dark,exp,3d|hero,case|webgl,transitions
+cuberto-com|Cuberto|Digital design and development agency.|Famous for its magnetic cursor and buttery hover effects.|agency|min,motion|hero,case,micro|gsap,micro
+darkroom-engineering|darkroom.engineering|Design and development studio (makers of Lenis).|Red pixel display type on black — from the team that built Lenis smooth scroll.|agency|dark,brut,exp|hero|lenis,webgl
+obys-agency|Obys Agency|Concept-driven design studio in the EU.|Constant award winners: kinetic type and preloaders with personality.|agency|type,exp,motion|hero,case|gsap,textreveal,transitions
+dogstudio-co|Dogstudio|Multidisciplinary creative studio.|"We make good shit" over a 3D dog head — iconic WebGL hero.|agency|dark,3d|hero,case|webgl
+resend-com|Resend|Email for developers.|Black canvas, serif type and a 3D cube — developer brand with luxury cues.|saas|dark,3d,lux|hero,pricing|webgl,3dprod
+apple-com-airpods-pro|Apple AirPods Pro 3|Product page for AirPods Pro 3.|The canonical scroll-scrubbed product page; study sequencing and type scale.|product,ecom|min,lux|hero,scroll|st,3dprod,parallax
+teenage-engineering|teenage engineering|Electronic products for people who love sound.|Product grid of sculptural white objects — industrial design company with a distinctive web voice.|product,ecom|min,swiss|hero,layout|
+nothing-tech|Nothing|Consumer tech brand — "making tech fun again".|Dot-matrix type and monochrome product storytelling.|product,ecom|min,type|hero|lenis
+poolsuite-net|Poolsuite|Ultra-summer internet radio station.|Retro Mac OS windows and vintage visuals — nostalgia as product.|product,culture|exp,illus|hero,micro|
