@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voyci — clone a voice, hear it speak</title>
+<meta name="description" content="Voyci clones a short voice sample with your own ElevenLabs key, stored only on this device, then speaks any line — including Hindi — in that voice.">
+<meta name="theme-color" content="#0c0e0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@400;500&family=Outfit:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%230c0e0b'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23c8f54a' stroke-width='1.4'/%3E%3Ccircle cx='16' cy='16' r='3.2' fill='%23e7b089'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#studio">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="./" aria-label="Voyci home">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-name">Voyci</span>
+  </a>
+  <p class="signal-read" id="signalRead">Signal idle</p>
+  <a class="library-link" href="../index.html">Library</a>
+</header>
+
+<main id="studio">
+  <section class="intro wrap">
+    <div class="orb" id="orb" aria-hidden="true">
+      <canvas id="orbCanvas" width="480" height="480"></canvas>
+    </div>
+    <div class="intro-copy">
+      <p class="kicker">Voice held on this device</p>
+      <h1>Hold a voice.<br><span>Hand it a line.</span></h1>
+      <p class="lede">One clear speaker, fifteen to twenty seconds. Voyci sends that take to your ElevenLabs account and reads any new line back in it — Hindi included. The key stays in this browser.</p>
+    </div>
+  </section>
+
+  <section class="key-dock wrap" aria-labelledby="keyTitle">
+    <h2 id="keyTitle">Key</h2>
+    <form id="keyForm" class="key-form">
+      <label class="field grow" for="apiKey">
+        <span class="sr">ElevenLabs API key</span>
+        <input id="apiKey" name="apiKey" type="password" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Paste your ElevenLabs API key">
+      </label>
+      <button type="button" class="text-key" id="toggleKey" aria-pressed="false">Show</button>
+      <button type="submit" class="key-btn" id="saveKey">Save key</button>
+      <button type="button" class="text-key" id="forgetKey">Forget key</button>
+    </form>
+    <p class="fine" id="keyNote">Stored only on this device. The key lives in this browser’s localStorage and is sent only to ElevenLabs when you clone or speak. <a href="https://elevenlabs.io/app/developers/api-keys" target="_blank" rel="noopener">Get an API key</a></p>
+    <p class="status" id="keyStatus" role="status"></p>
+    <p class="error" id="keyError" role="alert" hidden></p>
+  </section>
+
+  <div class="bench wrap">
+    <section class="capture" id="samplePanel" aria-labelledby="sampleTitle">
+      <div class="zone-head">
+        <h2 id="sampleTitle">Capture</h2>
+        <p class="zone-note">mp3, wav, m4a, or the microphone. One speaker, no music.</p>
+      </div>
+      <div class="meter">
+        <p class="duration" id="duration" aria-live="polite">—</p>
+        <canvas id="wave" class="wave" width="800" height="140" aria-hidden="true"></canvas>
+        <div class="ruler" id="ruler" aria-hidden="true">
+          <div class="ruler-band" id="rulerBand"></div>
+          <div class="ruler-mark" id="rulerMark" hidden></div>
+        </div>
+        <p class="ruler-labels"><span>0s</span><span>15–20s</span><span id="rulerEnd">30s</span></p>
+      </div>
+      <div class="sample-actions">
+        <button type="button" class="rec-btn" id="recordBtn" aria-pressed="false">Record</button>
+        <label class="text-key" for="fileInput">Upload</label>
+        <input class="file-input" id="fileInput" type="file" accept=".mp3,.wav,.m4a,audio/mpeg,audio/wav,audio/wave,audio/x-wav,audio/mp4,audio/x-m4a,audio/m4a">
+        <button type="button" class="text-key" id="clearSample" hidden>Clear</button>
+      </div>
+      <p class="guide" id="sampleGuide" data-level="empty">Add 15–20 seconds of one clear voice. Under 10 seconds, cloning stays off.</p>
+      <audio id="sampleAudio" controls hidden aria-label="Voice sample"></audio>
+      <p class="error" id="sampleError" role="alert" hidden></p>
+    </section>
+
+    <section class="lock" aria-labelledby="cloneTitle">
+      <div class="zone-head">
+        <h2 id="cloneTitle">Lock it in</h2>
+      </div>
+      <form id="cloneForm">
+        <label class="field" for="voiceName">
+          <span class="label-text">Voice name</span>
+          <input id="voiceName" name="voiceName" type="text" maxlength="100" autocomplete="off" value="My voice" required>
+        </label>
+        <label class="consent" for="consent">
+          <input id="consent" type="checkbox" name="consent">
+          <span>I am the speaker in this recording, or I have the speaker’s explicit permission to clone their voice.</span>
+        </label>
+        <p class="fine warn-note">Don’t use a clone to impersonate someone. Cloning another person’s voice without permission isn’t allowed.</p>
+        <button type="submit" class="key-btn" id="cloneBtn" disabled aria-describedby="cloneHint">Create voice</button>
+        <p class="hint" id="cloneHint"></p>
+      </form>
+      <p class="status" id="cloneStatus" role="status"></p>
+      <p class="error" id="cloneError" role="alert" hidden></p>
+      <h3 class="sub">On this device</h3>
+      <div id="voiceList" class="voice-list"></div>
+      <p class="fine verify-note">Deleting a voice removes it from your ElevenLabs account. If a clone needs verification, finish that in <a href="https://elevenlabs.io/app/voice-lab" target="_blank" rel="noopener">Voice Lab</a>.</p>
+      <p class="error" id="voiceError" role="alert" hidden></p>
+    </section>
+
+    <section class="script" aria-labelledby="speakTitle">
+      <div class="zone-head">
+        <h2 id="speakTitle">The line</h2>
+        <span class="kbd-hint"><kbd>Ctrl</kbd><kbd>Enter</kbd></span>
+      </div>
+      <label class="field script-field" for="speakText">
+        <span class="sr">Text to speak</span>
+        <textarea id="speakText" rows="5" spellcheck="false" placeholder="Write in any language. Hindi example: नमस्ते, यह मेरी आवाज़ है।"></textarea>
+      </label>
+      <div class="transport">
+        <label class="field" for="voiceSelect">
+          <span class="label-text">Voice</span>
+          <select id="voiceSelect"></select>
+        </label>
+        <label class="field" for="modelSelect">
+          <span class="label-text">Model</span>
+          <select id="modelSelect"></select>
+        </label>
+        <p class="model-note" id="modelNote"></p>
+        <div class="speak-bar">
+          <button type="button" class="key-btn" id="speakBtn" disabled aria-describedby="speakHint">Speak</button>
+          <p class="count" id="charCount">0 / 10,000</p>
+        </div>
+        <p class="hint" id="speakHint"></p>
+        <p class="status" id="speakStatus" role="status"></p>
+        <p class="error" id="speakError" role="alert" hidden></p>
+        <div class="result" id="result" hidden>
+          <audio id="resultAudio" controls preload="auto" aria-label="Generated speech"></audio>
+          <a class="key-btn" id="downloadBtn" download="voyci.mp3">Download</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="sitefoot">
+  <div class="wrap foot-row">
+    <p>Audio you upload is sent to ElevenLabs with your key. The key and voice ids stay in localStorage on this device. <button type="button" class="text-btn" id="forgetKeyFoot">Forget key</button></p>
+    <a href="../index.html">Library</a>
+  </div>
+</footer>
+<p class="toast" id="toast" role="status" aria-live="polite"></p>
+<noscript><p class="wrap noscript">Voyci needs JavaScript. It calls ElevenLabs from this browser; there is no Voyci server.</p></noscript>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
