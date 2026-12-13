@@ -255,7 +255,7 @@ try {
     document.head.appendChild(style);
     window.scrollTo(0, 0);
   });
-  await page.screenshot({ path: SHOTS + '/voyci_app_desktop.png', fullPage: true });
+  await page.screenshot({ path: SHOTS + '/voyci_identity_desktop.png', fullPage: true });
 
   await page.setViewportSize({ width: 390, height: 844 });
   await page.waitForTimeout(200);
@@ -264,7 +264,7 @@ try {
     return document.documentElement.scrollWidth - document.documentElement.clientWidth;
   });
   assert.ok(overflow <= 1, 'mobile overflow ' + overflow);
-  await page.screenshot({ path: SHOTS + '/voyci_app_phone.png', fullPage: true });
+  await page.screenshot({ path: SHOTS + '/voyci_identity_phone.png', fullPage: true });
   await page.setViewportSize({ width: 1280, height: 900 });
 
   quotaNext = true;

@@ -27,8 +27,11 @@
     voices: [],
     inflight: null,
     resultUrl: null,
-    confirmId: null
+    confirmId: null,
+    orbRaf: 0
   };
+  const SIGNAL = '#c8f54a';
+  const COPPER = '#e7b089';
 
   let toastTimer = 0;
 
@@ -116,39 +119,113 @@
     $('#rulerEnd').textContent = Math.round(scale) + 's';
   }
 
+  function setRecLabel(text) {
+    const btn = $('#recordBtn');
+    let label = btn.querySelector('.rec-label');
+    if (!label) {
+      btn.replaceChildren();
+      const dot = document.createElement('span');
+      dot.className = 'rec-dot';
+      dot.setAttribute('aria-hidden', 'true');
+      label = document.createElement('span');
+      label.className = 'rec-label';
+      btn.append(dot, label);
+    }
+    label.textContent = text;
+  }
+
   function drawWave(peaks, color) {
     const canvas = $('#wave');
+    if (!canvas) return;
     const dpr = Math.min(2, window.devicePixelRatio || 1);
     const w = canvas.clientWidth || 640;
-    const h = 72;
+    const h = canvas.clientHeight || 120;
     canvas.width = Math.round(w * dpr);
     canvas.height = Math.round(h * dpr);
     const g = canvas.getContext('2d');
     g.setTransform(dpr, 0, 0, dpr, 0, 0);
     g.clearRect(0, 0, w, h);
-    const data = peaks && peaks.length ? peaks : Array.from({ length: 48 }, () => 0.08);
+    const data = peaks && peaks.length ? peaks : Array.from({ length: 64 }, (_, i) => 0.12 + Math.sin(i * 0.45) * 0.04);
     const gap = 3;
     const bw = Math.max(2, (w - gap * (data.length - 1)) / data.length);
     const energy = data.reduce((sum, value) => sum + value, 0) / data.length;
     if (energy < 0.15) {
-      g.strokeStyle = 'rgba(21,20,19,.28)';
-      g.lineWidth = 1.5;
+      g.strokeStyle = 'rgba(200,245,74,.8)';
+      g.lineWidth = 1.75;
       g.beginPath();
-      g.moveTo(0, h / 2);
-      g.lineTo(w, h / 2);
+      const steps = 96;
+      for (let i = 0; i < steps; i++) {
+        const x = (i / (steps - 1)) * w;
+        const y = h / 2 + Math.sin(i * 0.42) * h * 0.16 + Math.sin(i * 0.11) * h * 0.04;
+        if (i === 0) g.moveTo(x, y);
+        else g.lineTo(x, y);
+      }
       g.stroke();
       return;
     }
-    g.fillStyle = color || 'rgba(21,20,19,.4)';
+    g.fillStyle = color || SIGNAL;
     data.forEach((amp, i) => {
-      const bh = Math.max(8, Math.min(1, amp) * (h - 12));
+      const bh = Math.max(4, Math.min(1, amp) * (h - 16));
       const x = i * (bw + gap);
       const y = (h - bh) / 2;
-      g.beginPath();
-      if (g.roundRect) g.roundRect(x, y, Math.max(1, bw - 0.5), bh, 2);
-      else g.rect(x, y, bw, bh);
-      g.fill();
+      g.fillRect(x, y, Math.max(1.5, bw - 1), bh);
     });
+  }
+
+  function drawOrb(level, peaks) {
+    const canvas = $('#orbCanvas');
+    if (!canvas) return;
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    const size = canvas.clientWidth || 280;
+    if (!size) return;
+    canvas.width = Math.round(size * dpr);
+    canvas.height = Math.round(size * dpr);
+    const g = canvas.getContext('2d');
+    g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    g.clearRect(0, 0, size, size);
+    const cx = size / 2;
+    const cy = size / 2;
+    const base = size * 0.26;
+    const glow = g.createRadialGradient(cx, cy, base * 0.1, cx, cy, base * 1.85);
+    glow.addColorStop(0, 'rgba(200,245,74,' + (0.16 + level * 0.45) + ')');
+    glow.addColorStop(0.45, 'rgba(231,176,137,' + (0.05 + level * 0.12) + ')');
+    glow.addColorStop(1, 'rgba(200,245,74,0)');
+    g.fillStyle = glow;
+    g.beginPath();
+    g.arc(cx, cy, base * 1.9, 0, Math.PI * 2);
+    g.fill();
+    const count = (peaks && peaks.length) || 72;
+    g.beginPath();
+    for (let i = 0; i <= count; i++) {
+      const amp = peaks ? peaks[i % peaks.length] : 0.3;
+      const angle = (i / count) * Math.PI * 2 - Math.PI / 2;
+      const radius = base * 0.72 + amp * size * 0.16;
+      const x = cx + Math.cos(angle) * radius;
+      const y = cy + Math.sin(angle) * radius;
+      if (i === 0) g.moveTo(x, y);
+      else g.lineTo(x, y);
+    }
+    g.closePath();
+    g.strokeStyle = state.recording ? COPPER : SIGNAL;
+    g.lineWidth = 1.6;
+    g.stroke();
+    g.beginPath();
+    g.arc(cx, cy, base * (0.28 + Math.min(level, 1) * 0.16), 0, Math.PI * 2);
+    g.fillStyle = COPPER;
+    g.fill();
+  }
+
+  function startOrb() {
+    cancelAnimationFrame(state.orbRaf);
+    const loop = (time) => {
+      if (state.recording) return;
+      const breath = 0.2 + Math.sin(time / 1100) * 0.08;
+      const count = 72;
+      const peaks = Array.from({ length: count }, (_, i) => 0.34 + Math.sin(i * 0.38 + time / 680) * 0.2);
+      drawOrb(breath, peaks);
+      state.orbRaf = requestAnimationFrame(loop);
+    };
+    state.orbRaf = requestAnimationFrame(loop);
   }
 
   function refresh() {
@@ -167,7 +244,7 @@
     $('#speakHint').textContent = speak.ok ? '' : speak.hint;
 
     const rec = $('#recordBtn');
-    rec.textContent = state.recording ? 'Stop' : (state.preparing ? 'Preparing…' : 'Record');
+    setRecLabel(state.recording ? 'Stop' : (state.preparing ? 'Preparing…' : 'Record'));
     rec.setAttribute('aria-pressed', String(state.recording));
     rec.classList.toggle('is-live', state.recording);
     rec.disabled = state.preparing || state.inflight === 'clone' || state.inflight === 'key';
@@ -197,6 +274,11 @@
       $('#sampleGuide').dataset.level = 'empty';
     }
     $('#duration').classList.toggle('is-live', state.recording);
+    document.body.classList.toggle('is-recording', state.recording);
+    const orb = $('#orb');
+    if (orb) orb.classList.toggle('is-live', state.recording);
+    const signal = $('#signalRead');
+    if (signal) signal.textContent = state.recording ? 'Listening' : (state.preparing ? 'Shaping the take' : 'Signal idle');
     updateRuler(Number.isFinite(seconds) ? seconds : 0, showSample && Number.isFinite(seconds));
     $('#clearSample').hidden = !state.sample || state.recording || state.preparing;
 
@@ -467,7 +549,7 @@
     player.removeAttribute('src');
     player.hidden = true;
     setError('sampleError', null);
-    drawWave(null, 'rgba(21,20,19,.4)');
+    drawWave(null, SIGNAL);
     refresh();
   }
 
@@ -484,7 +566,7 @@
     const player = $('#sampleAudio');
     player.src = url;
     player.hidden = false;
-    drawWave(next.peaks, '#151413');
+    drawWave(next.peaks, SIGNAL);
     setError('sampleError', null);
     refresh();
   }
@@ -541,7 +623,9 @@
       for (let j = 0; j < step; j++) max = Math.max(max, Math.abs(data[i * step + j] - 128) / 128);
       peaks.push(max);
     }
-    drawWave(peaks, '#e5482d');
+    drawWave(peaks, COPPER);
+    const level = peaks.reduce((sum, value) => sum + value, 0) / peaks.length;
+    drawOrb(level, peaks);
     state.raf = requestAnimationFrame(levelLoop);
   }
 
@@ -587,6 +671,7 @@
       state.audioCtx = ctx;
       state.analyser = analyser;
     } catch { state.audioCtx = null; state.analyser = null; }
+    cancelAnimationFrame(state.orbRaf);
     state.recording = true;
     state.recordStarted = performance.now();
     recorder.start();
@@ -602,6 +687,7 @@
   async function stopRecording() {
     if (!state.recording) return;
     state.recording = false;
+    startOrb();
     state.preparing = true;
     clearInterval(state.recordTimer);
     cancelAnimationFrame(state.raf);
@@ -835,9 +921,11 @@
     });
 
     addEventListener('resize', () => {
-      if (!state.recording) drawWave(state.sample && state.sample.peaks, '#151413');
+      if (!state.recording) drawWave(state.sample && state.sample.peaks, SIGNAL);
     });
     addEventListener('pagehide', () => {
+      cancelAnimationFrame(state.orbRaf);
+      cancelAnimationFrame(state.raf);
       if (state.stream) state.stream.getTracks().forEach(track => track.stop());
       if (state.sample && state.sample.url) URL.revokeObjectURL(state.sample.url);
       if (state.resultUrl) URL.revokeObjectURL(state.resultUrl);
@@ -861,9 +949,10 @@
     renderVoices();
     bind();
     refresh();
-    drawWave(null, 'rgba(21,20,19,.4)');
+    drawWave(null, SIGNAL);
+    startOrb();
     addEventListener('load', () => {
-      if (!state.recording) drawWave(state.sample && state.sample.peaks, state.sample ? '#151413' : 'rgba(21,20,19,.4)');
+      if (!state.recording) drawWave(state.sample && state.sample.peaks, SIGNAL);
     });
   }
 
